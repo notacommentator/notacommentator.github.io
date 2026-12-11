@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "The Uninspiring, the Ungovernable and the Unthinkable"
+title:  "NOT PUBLISHED YET - UNFINISHED"
 date:   2026-11-05 22:00:00 +1000
 categories: Analysis
 tags: state_election
