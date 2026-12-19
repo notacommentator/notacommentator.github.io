@@ -23,7 +23,7 @@ A bit of an unusual situation in this campaign was also the behaviour of the uni
 
 As I suggested might happen, Allan's seat was indeed lost. Carroll's too. In fact, some of these seats are Labor strongholds that have held for generations. The anti-Labor swings were huge. Of course, since these were once the safest of safe Labor seats, they're now marginal Liberal seats and so it would only take a fairly small shift in the vote for them to be regained in four years time (and I expect most of the western seats will be unless the Liberals govern incredibly well). I think that the path to government elsewhere will be harder, especially due to the four-way split we've got going on.
 
-I do not think it is impossible for Labor to win next term, but it the lack of MPs leaves them severely weakened. Since they are one of the two (historically) major parties, the federal party still exists and they have had strong supporter from voters in the past, they would still be viewed as the natural alternative to the Coalition. It can only happen, however, if Labor finds a renewed sense of direction and purpose, combined with a poor performance from the Liberal Party in government.
+I do not think it is impossible for Labor to win next term, but the lack of MPs leaves them severely weakened. Since they are one of the two (historically) major parties, the federal party still exists and they have had strong supporter from voters in the past, they would still be viewed as the natural alternative to the Coalition. It can only happen, however, if Labor finds a renewed sense of direction and purpose, combined with a poor performance from the Liberal Party in government.
 
 Speaking of...
 
